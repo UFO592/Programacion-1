@@ -31,7 +31,6 @@ while True:
     mostrar_tablero()
     
     print()
-    #ocupo que se vean los numeros que escogio el jugador
           
     while True:
         try:
@@ -70,6 +69,7 @@ while True:
     
     input('\npresiona un boton para continuar ')
     
+    #muestra las posiciones que escogio el jugador
     if baraja[opcion1]!=baraja[opcion2]:
         baraja_ocul[opcion1] = '?'
         baraja_ocul[opcion2] = '?'

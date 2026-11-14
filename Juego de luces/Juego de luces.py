@@ -26,6 +26,7 @@ luces = np.zeros(cantidad, dtype=np.uint8)
 tablero_inicial(cantidad)
 
 while True:
+    #Visualisacion de las luces
     print("\nPosición:", end=" ")
     for i in range(luces.size):
         print(f"{i + 1:>3}", end=" ")
