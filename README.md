@@ -14,6 +14,7 @@ Juego que consiste en encender todas las luces.
 
 ### Juego del memorama
 Juego donde tienes que encontrar todos los pares.
+Tienes que seleccionar dos ubicaciones para revelar los numeros y si aciertas, el par va a quedar revelado
 
 ### Juego del blackjack
 Juego del blackjack.

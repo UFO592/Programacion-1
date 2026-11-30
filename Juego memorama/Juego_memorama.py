@@ -44,7 +44,8 @@ while True:
                 print('ERROR. Tiene que ser un numero dentro del rango [1,10]')
         except ValueError:
             print('ERROR. Tiene que ser un numero entero dentro del rango [1,10]')
-            
+
+# Seleccion del par a revelar         
     while True:
         try:
             opcion2 = int(input('\nEscoge una segunda posicion: '))
@@ -59,7 +60,7 @@ while True:
                 print('ERROR. Tiene que ser un numero dentro del rango [1,10]')
         except ValueError:
             print('ERROR. Tiene que ser un numero entero dentro del rango [1,10]')
-    
+
     opcion1 -= 1
     opcion2 -= 1
     baraja_ocul[opcion1] = baraja[opcion1]

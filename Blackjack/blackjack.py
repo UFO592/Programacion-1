@@ -56,6 +56,7 @@ for i in range(2):
         mano_jugador.append(dar_carta())
         mano_IA.append(dar_carta())
 
+#muestra las cartas del jugador y una de la maquina
 while True:
     print('Mano del jugador')
     for i in range(len(mano_jugador)):
